@@ -1,0 +1,4 @@
+¿Por qué es importante que los proyectos de software mantengan un registro de cambios usando herramientas como Git?
+
+
+PORQUE PODEMOS AUDITAR LOS CAMBIOS DE LOS ARCHIVOS
